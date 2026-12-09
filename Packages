@@ -3060,22 +3060,21 @@ Icon: https://huayuarc.github.io/icon/huayuarc.jpg
 Name: VolumeMixer
 
 Package: com.brkr1.tweaks.betterccvpn
-Version: 0.1
+Version: 3.6
 Architecture: iphoneos-arm64e
-Maintainer: brkr1
+Maintainer: Ntonia
+Installed-Size: 696
 Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.brkr1.tweaks.betterccvpn-0.1-roothide.deb
-Size: 21168
-MD5sum: 85dfd214bba170add6775ac9b114e310
-SHA1: 8d52f55508476b2b271236320e5d0a9a665d826d
-SHA256: c200e71bae67b4ef1a4a09d5986ed28dbe1e48101cfd4b8b8e721f5b53cbaa56
+Filename: debs/com.brkr1.tweaks.betterccvpn-3.6-roothide.deb
+Size: 214084
+MD5sum: 6fee1df6811cee952a66aa37f270c653
+SHA1: fb03fbb5bb47281471a509c59bbfaf9adf4e05d6
+SHA256: f1eabc3b52d88ef4b3438386cdf4566c36217adf037542f02d36734c5a686504
 Section: Tweaks
-Description: Control Center VPN toggle - hold to pick which configured VPN is active.
-Author: brkr1
-Depiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
-Icon: https://huayuarc.github.io/icon/betterccvpn.png
-Name: BetterCCVPN
-Sileodepiction: https://brkr1.github.io/repo/depictions/com.brkr1.tweaks.betterccvpn/depiction.json
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
 
 Package: com.bsnh.touch3ddeblur
 Version: 1.0
@@ -4129,6 +4128,22 @@ Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15
 Author: crctdd
 Name: DasX
 
+Package: com.crctdd.detent
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: debs/com.crctdd.detent-0.0.1-rootless.deb
+Size: 53484
+MD5sum: d72119d50fafd0b571acf699f113eee4
+SHA1: f8baba1bd545aa6dcd56ce0786ff668fc4ea69f5
+SHA256: 067433c8bfeecc92646fd637d9ae1cafb3a9ad6b918bc33a22990901f37547ea
+Section: Tweaks
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Detent
+
 Package: com.crctdd.disablecallpop
 Version: 0.0.2
 Architecture: iphoneos-arm64
@@ -4248,6 +4263,22 @@ Section: Utilities
 Description: 终端cd 图片目录，回车，gifmake，回车，可获得一张.gif。输入fps 30，就是30帧。输入speed 1.5，就是动画速度1.5倍。
 Author: crctdd
 Name: GIFMake(图片合成GIF)
+
+Package: com.crctdd.invisinotif
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.invisinotif-0.0.1-roothide.deb
+Size: 4276
+MD5sum: 1800c90dbada6a6634470031e3cf174c
+SHA1: 038c02d915d6a0e1c99845b579096d0a85c0e17d
+SHA256: b8d78a930059cf5c7074b137c41e79926c9bd75fd133e21ec20ba6280900d645
+Section: Tweaks
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Invisinotif
 
 Package: com.crctdd.ios27animation
 Version: 0.1.5
@@ -4905,20 +4936,19 @@ Icon: https://huayuarc.github.io/icon/fipad.png
 Name: Fipad 仿IPAD可调节后台
 
 Package: com.doimty.fiona
-Version: 0.3
+Version: 0.4-4
 Architecture: iphoneos-arm64
 Maintainer: doimty
 Installed-Size: 304
 Depends: firmware (>= 15.0)
-Filename: debs/com.doimty.fiona-0.3-rootless.deb
-Size: 5076
-MD5sum: e1480f97a88fc2a40db7c1e93dcb6763
-SHA1: c0426308232a9f5c4e2e07c919ad4aad382512fc
-SHA256: 2dfeafcc6cc0e9828d4a4ed6598b0f355f6cefa3446c4e661e620b5d89a9998b
+Filename: debs/com.doimty.fiona-0.4-4-rootless.deb
+Size: 5268
+MD5sum: 0c5e8cb11145c5f3f52185cd435bc884
+SHA1: 6357e67e8b23a43c573fde67c72ae7f5e1930fb8
+SHA256: 4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2
 Section: Tweaks
-Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
 Author: doimty
-Icon: https://huayuarc.github.io/icon/fiona.png
 Name: Fiona
 
 Package: com.doimty.insulation
@@ -8571,17 +8601,17 @@ Icon: https://wwg151.github.io/images/islandnotice.png
 Name: IslandNotice
 
 Package: com.mg.pavo
-Version: 1.2.0
-Architecture: iphoneos-arm64e
+Version: 1.2.3
+Architecture: iphoneos-arm64
 Maintainer: M哥
-Installed-Size: 4539
+Installed-Size: 4686
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
 Suggests: com.opa334.ccsupport
-Filename: debs/com.mg.pavo-1.2.0-roothide.deb
-Size: 1739208
-MD5sum: c197f96ec0a9cc2c27c599cb0395e97b
-SHA1: 9250dcf9ef95eaef9ade74d956febb33e1e984cf
-SHA256: 18705dae9796fbe59cd73b08a8ce50996c7c173932ed9550e24d0727bdf833ac
+Filename: debs/com.mg.pavo-1.2.3-rootless.deb
+Size: 1776388
+MD5sum: 8a8605cc275d83a5f518d69bd8cc5a9f
+SHA1: c8c244c16e81b999941a701d99ea29274d1f30a6
+SHA256: cb9011e56eb1a8d557374f4d5c1b068dbaa1cef13029ba324bde876ee691edc2
 Section: Tweaks
 Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
  Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
@@ -16897,16 +16927,16 @@ Icon: https://tsangbaby.github.io/Icon/Arc-X.png
 Name: Arc-X
 
 Package: com.tsangbaby.galaxy
-Version: 0.9.15
-Architecture: iphoneos-arm64
+Version: 0.9.17
+Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
-Installed-Size: 3040
+Installed-Size: 3072
 Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.tsangbaby.galaxy-0.9.15-rootless.deb
-Size: 733684
-MD5sum: 1d280c5ffde69a93696478003e301716
-SHA1: cad820e85f333f475922fe5abcae0ea80756f1ab
-SHA256: 5f395d36cb71605ed65fec8ee911d6281bf5a5aabffc1d9f6d5aaf33e37dc787
+Filename: debs/com.tsangbaby.galaxy-0.9.17-roothide.deb
+Size: 743180
+MD5sum: 617a6ea30af5c752fcce55dd37ba6eca
+SHA1: ab8cca2ada6c3dd1389ad457ae7dc9c157694f38
+SHA256: 515321e2b79ec2037179e84e7865260fffcc9ac903bf0cb176b66893d292959e
 Section: Tweaks
 Description: Independent circular app launcher for iOS 15 and later.
 Author: Tsangbaby
@@ -24771,6 +24801,22 @@ Author: XUUᶻ
 Icon: https://huayuarc.github.io/icon/douyin.jpg
 Name: 抖音助手
 
+Package: com.xx.supervolume
+Version: 0.1.12
+Architecture: iphoneos-arm64e
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.12-roothide.deb
+Size: 106080
+MD5sum: 895e6cc9b49b079316dea65c9ee2b521
+SHA1: 2ddb99d94a1cbdbcd09e0f0c3e6dbab66fd1ba98
+SHA256: 65df2e9857e32c548fca901b9ae55abe384f912751cb1b2c50840242e53646f8
+Section: Tweaks
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Author: xx
+Icon: file:///Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+Name: 多路音频控制
+
 Package: com.xybp888.callassist16.dopamine
 Version: 3.1.1
 Architecture: iphoneos-arm64
@@ -24923,6 +24969,22 @@ Description: 一刀破解58元液态玻璃
 Author: yd
 Icon: https://winaviation.github.io/repo/depictions/jl.liquidass/icon.png
 Name: 液态玻璃
+
+Package: com.yechen.ccplayer
+Version: 1.7.599
+Architecture: iphoneos-arm64
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/com.yechen.ccplayer-1.7.599-rootless.deb
+Size: 4307412
+MD5sum: f4fd33377b0ed3aa934374a83a2ddf4a
+SHA1: 2b4733b90f313e113dabf75e770ee9654504453b
+SHA256: 93bd7faa3dc4cf399d26ed17462a4e8e53fc2989fe421737ee669eb17686d5e7
+Section: Tweaks
+Description: 这是一款加强控制中心3x2/4x2播放器美化的插件
+Author: 夜辰
+Name: cc播放器
 
 Package: com.ylr.wchook
 Version: 2.2-9
@@ -25337,16 +25399,16 @@ Name: 静音响铃
 Sileodepiction: https://temple002.github.io/zhuifeng/depictions/allowringinmute.json
 
 Package: com.zhuifeng.dateinfo
-Version: 1.5.5
+Version: 1.5.6
 Architecture: iphoneos-arm64e
 Maintainer: zhuifeng
-Installed-Size: 1672
+Installed-Size: 1688
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
-Filename: debs/com.zhuifeng.dateinfo-1.5.5-roothide.deb
-Size: 283336
-MD5sum: ce1b14cb99f066c25661c6b790418292
-SHA1: 171593e56e0cbd1f747209193100e06295e17225
-SHA256: 67eed02eb8c0b46c8ece93ab08a23618203a54fdddf2ec8a4c282f235a7befb1
+Filename: debs/com.zhuifeng.dateinfo-1.5.6-roothide.deb
+Size: 284564
+MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
+SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
+SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
 Section: Tweaks
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Author: zhuifeng
@@ -26760,15 +26822,16 @@ Icon: https://paisseon.github.io/icons/Reverie.png
 Name: Reverie
 
 Package: local.amap.twotabs
-Version: 1.3.1
-Architecture: iphoneos-arm64
+Version: 1.3.2
+Architecture: iphoneos-arm64e
 Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: debs/local.amap.twotabs-1.3.1-rootless.deb
-Size: 1091796
-MD5sum: b8f0dfa0484d0b682dde3716af99ee9b
-SHA1: e5022e5e58dddf20673593f250822e70e10414fa
-SHA256: 23b17b44149a8135f2ada343e79937c0c3adaccc5ea8cf1ffe9cd3d431489b6d
+Filename: debs/local.amap.twotabs-1.3.2-roothide.deb
+Size: 1092392
+MD5sum: dd721bae6b47e2c1bc803c70fee79b76
+SHA1: cb75e1d0952d8bc8ffde6f53ce56c827e5646786
+SHA256: f90c0657325c9e92fa73e1d0c021cbeaacaa5ab03eece7195ab89489af50c97b
 Section: Tweaks
 Description: 人民的高德，不忘初心砥砺前行
 Author: 祁厅长
@@ -26794,34 +26857,57 @@ Icon: https://huayuarc.github.io/icon/nomo.jpg
 Name: NOMO 解锁PRO
 
 Package: local.jibo.batteryicon
-Version: 1.0.30
-Architecture: iphoneos-arm64e
+Version: 1.0.33
+Architecture: iphoneos-arm64
 Maintainer: 季伯腾
 Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: debs/local.jibo.batteryicon-1.0.30-roothide.deb
-Size: 179700
-MD5sum: 6750f6a419d0607f472f9653f6d95a54
-SHA1: a256de6c6481997a5758adf611bdbb05edc3099b
-SHA256: cc0096d90d86e818b7b8e84e6ecf41a9fe1ac522b4eaa480c69fd7f451534dae
+Filename: debs/local.jibo.batteryicon-1.0.33-rootless.deb
+Size: 453728
+MD5sum: 28be631f7efcd122a66cab406b6efd9b
+SHA1: 41a7734df568029cc1578c5b6805a100fec124e9
+SHA256: 34e16e25518b96a951bb5dc7ae9fd5913a71bed8ee32f1049300f2d1f724a92b
 Section: Tweaks
-Description: 季伯电池图标 · 把状态栏电池换成可定制的电量图形（骨形/胶囊/圆角方/心形/糖果/火麒麟 AK47/雷神 M4A1/幻神 M200/手枪·沙鹰/军铲），图形内直接显示电量百分比
- 适配系统：iOS 15.0 - 17.3.1；架构：arm64 + arm64e（fat）；引擎：无根 rootless / 隐根 roothide 各一包。
+Description: 季伯状态栏 · 电池 / 信号 / WiFi / 蜂窝 状态栏美化
+ 分组主页点卡片进入对应设置：电池图标（35 款形状、9 色填充、描边 / 数字 / 大小 / 位置 / 转圈 / 充电动画）；
+ 信号图标（25 款主题、单卡 / 双卡手动单选并直接控制状态栏、信号大小 0.80–1.30 缩放）。
+ WiFi 图标与蜂窝图标将在后续版本开放。
  .
- 功能一览：
- · 状态栏电池替换为电量图形，形状（骨形/胶囊/圆角方/心形/糖果，外加穿越火线五款装备：火麒麟 AK47 红、雷神 M4A1 蓝、幻神 M200 金、手枪·沙鹰 钢、军铲 铜）、填充颜色（5 套：经典绿、薄荷绿、冰川蓝、琥珀橙、葡萄紫）、描边粗细（3 档）都可选
- · 描边跟随系统深浅色（浅色底黑边，深色底白边），低电量 ≤20% 自动转红、≤10% 缓慢轻闪
- · 图形内显示当前电量百分比，字号按可用宽度与横条高度自适应，不压描边、边缘为像素级实心笔画
- · 充电时左侧出现闪电并呼吸闪烁，填充色同步呼吸，整颗电池在状态栏上前后来回晃动
- · 显示 100% 时停止晃动，闪电保留
- · 不充电时只显示放大一号的百分比，整颗图形完全静止
- · 满电 100% 时图标闪一次高光
- · 设置页可开关图形内百分比、切换系统默认字体、加数字细描边、步进+输入微调百分比位置、调节字号上限、开关充电动画与呼吸光并调速度、一键恢复默认，并提供微信赞助码与 QQ 交流群入口
- .
- 说明：只替换状态栏电池外观，不改真实电量、不改信号与 Wi-Fi。
+ 适配 iOS 15.0–17.3.1，rootless 无根 / roothide 隐根双引擎；只改状态栏外观，不改真实电量、信号强度与 Wi-Fi。
 Author: 季伯腾
 Icon: https://sini921.github.io/repo/sileodepiction/icon/batteryicon.png
-Name: 季伯电池图标
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/batteryicon/js.json
+Name: 季伯状态栏
+
+Package: local.minis.ios27flashlight
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: Local Developer
+Depends: firmware (>= 16.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.wkk.glasssuitex
+Filename: debs/local.minis.ios27flashlight-1.2.0-roothide.deb
+Size: 1799504
+MD5sum: be731ad7054078fac09a8ffff3ed80d7
+SHA1: b4a9e776f7b8ed8089c82eecc35196d354df6c0d
+SHA256: 2f41861f087e755f4a1e6a4ba91095775d78fdfb10aaf4e8b0ba3f3a8e76aba9
+Section: Tweaks
+Description: Native flashlight settings refresh for roothide; iOS 16-17. Beam hardware requires iPhone 14/15 Pro series. This updated package has not been device-tested.
+Author: wkk (original implementation); local compatibility work
+Name: iOS 27 手电筒
+
+Package: local.tweakmanager
+Version: 1.0.48
+Architecture: iphoneos-arm64
+Maintainer: local
+Installed-Size: 288
+Depends: firmware (>= 16.0), preferenceloader, mobilesubstrate, com.opa334.altlist (>= 1.0.4), iya.banana.hide2less.compat (>= 0.1.0)
+Filename: debs/local.tweakmanager-1.0.48-rootless.deb
+Size: 51828
+MD5sum: c28274ffb258db4a4c7ff84bb01937b1
+SHA1: a6bd0c6778fa391611f35c473ad495371f83f5a1
+SHA256: 74eada05206cc67fc8b3df2689f17a2b5038aaba4b31660a86f5b00209ee0957
+Section: Tweaks
+Description: 一键启用或禁用注入插件，可保存禁用偏好并一键恢复全部插件；长按应用图标可本次无插件启动；支持按应用配置插件注入（直写 Choicy 配置，路径对齐 roothide jbroot）。应用列表外链系统 AltList.framework 原生渲染，已生效配置的应用自动置顶，取消配置后自动回到普通排序；首页与偏好禁用清单搜索框与应用程序列表同式（导航栏胶囊搜索栏）；重置设置可清空按应用配置并恢复全部插件启用。
+Author: local
+Name: 插件管理
 
 Package: me.ikghd.pmp
 Version: 2.0
@@ -27750,43 +27836,43 @@ Name: Legacy arm64e Support
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/oldabi/js.json
 
 Package: org.coolstar.libhooker
-Version: 1.6.9-27
+Version: 1.6.9-35
 Architecture: iphoneos-arm64e
-Maintainer: libhooker roothide port contributors
-Installed-Size: 580
+Maintainer: Doimty
+Installed-Size: 648
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
 Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
 Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
 Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
-Filename: debs/org.coolstar.libhooker-1.6.9-27-roothide.deb
-Size: 52972
-MD5sum: 97b257683e1a96765ed5d4395f2554f2
-SHA1: 63328e8956b1f27514b32d732d90c6114c1762fd
-SHA256: 0476117567482aaf90c98022c3bf7c074c6d5829027d3eef92d1f04945108433
+Filename: debs/org.coolstar.libhooker-1.6.9-35-roothide.deb
+Size: 54660
+MD5sum: 574e15a1c06261eee61fedb843a9431a
+SHA1: 0976e108d3b37f27c7bb5f399c3d891739123ce4
+SHA256: 475c56528c395bc5f9d9c1280774591044518680c28c71537294b01259f4d9ce
 Section: Tweak Injection
 Priority: optional
 Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
-Author: CoolStar and contributors
-Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
+Author: CoolStar (libhooker), Doimty (roothide port)
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
 Name: libhooker
-Sileodepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
 
 Package: org.coolstar.libhooker-configurator
-Version: 1.5.1
+Version: 1.5.9.3
 Architecture: iphoneos-arm64e
-Maintainer: RootHide addon maintainers
+Maintainer: Doimty
 Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
-Filename: debs/org.coolstar.libhooker-configurator-1.5.1-roothide.deb
-Size: 299080
-MD5sum: b8afa5b3949c465c30c33bac893f9f53
-SHA1: becee24ef7948115665265c678f834e964c826bb
-SHA256: 0a624d7b863e9a3c9877f80fa9cd51aa7e1890b27f5a3a6260827bde92291a49
+Filename: debs/org.coolstar.libhooker-configurator-1.5.9.3-roothide.deb
+Size: 435872
+MD5sum: 1ff4303c964680d2898e07ec33bae5da
+SHA1: e9dd90c611ac2ca5f6b569a3bf811f1f99c2455a
+SHA256: 794e6bdb26433e888e43a20b75b203acb1a41704d751ff8f9e1b22e745a104c4
 Section: Tweaks
 Priority: optional
 Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
  This product includes software developed by CoolStar.
  Licensed for the Procursus bootstrap only.
-Author: CoolStar
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 Name: libhooker Configurator
 
 Package: org.mlgm.sileo
